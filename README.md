@@ -16,7 +16,7 @@ Trabalho com infraestrutura, redes, segurança e nuvem, e desenvolvo sistemas pa
 ### Em números
 
 <p align="center">
-<img src="assets/atividade-pt.svg" width="412" alt="Contribuições por mês em 2026: jul 37, ago 19, set 21, out 17, nov 32, dez 72. Total: 198.">
+<img src="assets/atividade-pt.svg" width="412" alt="Contribuições por mês, incluindo repositórios privados: jul 37, ago 19, set 21, out 17, nov 32, dez 73. Total: 199.">
 <img src="assets/tecnologias-pt.svg" width="412" alt="Tecnologias nos 8 projetos: React 8, TypeScript 8, PostgreSQL 7, Express 3, Fastify 2, NestJS 2.">
 </p>
 
@@ -117,7 +117,7 @@ For services and partnerships, reach me through [my website](https://esstecnolog
 ### Numbers
 
 <p align="center">
-<img src="assets/atividade-en.svg" width="412" alt="Contributions per month in 2026: Jul 37, Aug 19, Sep 21, Oct 17, Nov 32, Dec 72. Total: 198.">
+<img src="assets/atividade-en.svg" width="412" alt="Contributions per month, private repositories included: Jul 37, Aug 19, Sep 21, Oct 17, Nov 32, Dec 73. Total: 199.">
 <img src="assets/tecnologias-en.svg" width="412" alt="Technologies across the 8 projects: React 8, TypeScript 8, PostgreSQL 7, Express 3, Fastify 2, NestJS 2.">
 </p>
 
